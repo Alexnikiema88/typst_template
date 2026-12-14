@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Farbschema wie in feif.cls (\lstset):
+  Schlüsselwörter blau, Kommentare grau, Zeichenketten grün, Rest schwarz.
+-->
+<plist version="1.0">
+<dict>
+  <key>name</key><string>FEIF listings</string>
+  <key>settings</key>
+  <array>
+    <dict>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key><string>#000000</string>
+        <key>background</key><string>#FFFFFF</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Schlüsselwörter</string>
+      <key>scope</key><string>keyword, storage, support.function, support.type, constant.language, variable.language</string>
+      <key>settings</key><dict><key>foreground</key><string>#0000FF</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Operatoren</string>
+      <key>scope</key><string>keyword.operator, punctuation</string>
+      <key>settings</key><dict><key>foreground</key><string>#000000</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Kommentare</string>
+      <key>scope</key><string>comment</string>
+      <key>settings</key><dict><key>foreground</key><string>#808080</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Zeichenketten</string>
+      <key>scope</key><string>string</string>
+      <key>settings</key><dict><key>foreground</key><string>#5FF608</string></dict>
+    </dict>
+  </array>
+</dict>
+</plist>
