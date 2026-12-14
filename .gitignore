@@ -1,0 +1,10 @@
+# Übersetzte PDFs (die PDFs in template/assets und figs/ bleiben erhalten)
+/*.pdf
+
+# Editor / Betriebssystem
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
