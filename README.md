@@ -70,7 +70,5 @@ only appears if something is cited.
   example is omitted.
 - **Equation spacing:** In TeX, the space above a display equation depends on
   the length of the preceding line. Typst always uses the value for short lines.
-- **Typos kept from the original:** "Abgabe des Arbeit:", "Dankesagung" and
-  "Intership Period" appear like this in the original and were kept on purpose.
 - **SVG graphics:** Page-sized SVG files were cropped to their drawing area, as
   the LaTeX `svg` package does.
